@@ -1,0 +1,11 @@
+build/
+build-farm/
+setup.log
+# your disc and everything derived from it (REPO_RULES section 3)
+game/
+work/
+generated/
+*.iso
+*.zip
+*.cof
+*.run

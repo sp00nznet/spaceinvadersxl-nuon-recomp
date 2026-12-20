@@ -1,0 +1,3 @@
+[submodule "nuonrecomp"]
+	path = nuonrecomp
+	url = https://github.com/sp00nznet/nuonrecomp.git
