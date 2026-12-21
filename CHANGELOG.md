@@ -12,4 +12,5 @@ All notable changes to this project are documented here. The format follows
   of Space Invaders (shooting, scoring, the UFO, shields). Keyboard input.
 - `Setup.cmd` quick start: builds the toolkit, extracts the program from your
   disc, recompiles it and starts the game.
-- Needs nuonrecomp#5-#11; the submodule points at #11.
+- The toolkit submodule tracks nuonrecomp's `main` (the changes this game
+  needed landed in nuonrecomp#10 and #11).
